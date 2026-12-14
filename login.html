@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StaffDesk | Employee Login</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="login-left">
+        <div class="brand">
+            <i class="fa-solid fa-users-gear"></i>
+            <span>StaffDesk</span>
+        </div>
+
+        <div class="welcome">
+            <h1>Manage your workforce smarter.</h1>
+            <p>
+                Welcome to StaffDesk — your centralized platform
+                for managing employees, departments, attendance
+                and workplace operations.
+            </p>
+        </div>
+
+        <div class="features">
+            <p><i class="fa-solid fa-user-check"></i> Employee Management</p>
+            <p><i class="fa-solid fa-calendar-check"></i> Attendance Tracking</p>
+            <p><i class="fa-solid fa-chart-line"></i> Workforce Insights</p>
+        </div>
+
+        
+    </div>
+
+    <div class="login-right">
+        <form class="login-form" id="loginForm">
+
+            <div class="mobile-brand">
+                <i class="fa-solid fa-users-gear"></i> StaffDesk
+            </div>
+
+            <h2>Welcome Back!</h2>
+            <p class="subtitle">Sign in to access your employee dashboard.</p>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <div class="input-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Password</label>
+                <div class="input-box">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password"
+                           placeholder="Enter your password" required>
+                    <button type="button" class="toggle-password"
+                            id="togglePassword" aria-label="Show password">
+                        <i class="fa-solid fa-eye"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="form-options">
+                <label class="remember">
+                    <input type="checkbox" id="remember">
+                    Remember me
+                </label>
+                <a href="#" id="forgotPassword">Forgot Password?</a>
+            </div>
+
+            <p id="message" class="message" role="alert"></p>
+
+            <button type="submit" id="loginButton">
+                <span>Sign In</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <p class="security-note">
+                <i class="fa-solid fa-shield-halved"></i>
+                Secure Employee Access
+            </p>
+
+            <p style="text-align:center; margin-top:20px; font-size:14px;">
+    Don't have an account?
+    <a href="signup.html" style="color:#2563eb; font-weight:600;">
+        Create Account
+    </a>
+</p>
+        </form>
+    </div>
+
+</div>
+
+<script src="js/login.js"></script>
+</body>
+</html>
